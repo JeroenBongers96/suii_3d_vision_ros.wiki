@@ -4,7 +4,7 @@ The [suii_3d_vision_ros](https://github.com/JeroenBongers96/suii_3d_vision_ros) 
 
 ## Accuracy X,Y,Z and Theta
 ### Axis
-![Axis accuracy results](https://github.com/JeroenBongers96/suii_3d_vision_ros/blob/master/images/Accuracy_test_axis.png)
+![Axis accuracy results](https://github.com/JeroenBongers96/suii_3d_vision_ros/blob/master/images/Accuracy_test_axis.png) ![Axis](https://github.com/JeroenBongers96/suii_3d_vision_ros/blob/master/images/Axis.png)
 
 |                                  |2D-vision Error|3D-vision Error|
 |---                               |---            |---            |
@@ -18,6 +18,8 @@ The [suii_3d_vision_ros](https://github.com/JeroenBongers96/suii_3d_vision_ros) 
 ---
 
 ### Bearing
+![Bearing accuracy test](https://github.com/JeroenBongers96/suii_3d_vision_ros/blob/master/images/Accuracy_test_bearing.png) ![Bearing](https://github.com/JeroenBongers96/suii_3d_vision_ros/blob/master/images/Bearing.png)
+
 |                                  |2D-vision Error|3D-vision Error|
 |---                               |---            |---            |
 |Standard deviation X [mm]         |0.89           |0.92           |
@@ -30,6 +32,8 @@ The results of the 2D and 3D-vision solution are approximately the same. In the 
 ---
 
 ### Bearing box
+![Bearing box accuracy test](https://github.com/JeroenBongers96/suii_3d_vision_ros/blob/master/images/Accuracy_test_bearing_box.png) ![Bearing box](https://github.com/JeroenBongers96/suii_3d_vision_ros/blob/master/images/Bearing_box.png)
+
 |                                  |2D-vision Error|3D-vision Error|
 |---                               |---            |---            |
 |Standard deviation X [mm]         |9.79           |0.38           |
@@ -42,6 +46,8 @@ The conclusion for this object is the same as the axis in the X, Y and Z directi
 ---
 
 ### Big black profile
+![Big black profile accuracy test](https://github.com/JeroenBongers96/suii_3d_vision_ros/blob/master/images/Accuracy_test_big_black_profile.png) ![Big black profile](https://github.com/JeroenBongers96/suii_3d_vision_ros/blob/master/images/Big_black_profile.png)
+
 |                                  |2D-vision Error|3D-vision Error|
 |---                               |---            |---            |
 |Standard deviation X [mm]         |0.86           |10.89          |
@@ -54,6 +60,8 @@ The 3D-vision resulted in a worse accuracy in the X and Y direction. This is due
 ---
 
 ### Big nut
+![Big nut accuracy test](https://github.com/JeroenBongers96/suii_3d_vision_ros/blob/master/images/Accuracy_test_big_nut.png) ![Big nut](https://github.com/JeroenBongers96/suii_3d_vision_ros/blob/master/images/Big_nut.png)
+
 |                                  |2D-vision Error|3D-vision Error|
 |---                               |---            |---            |
 |Standard deviation X [mm]         |0.83           |0.90           |
@@ -66,12 +74,15 @@ The results between 2D and 3D-vision are approximately the same. The 2D-vision s
 ---
 
 ### Distance tube
+![Distance tube](https://github.com/JeroenBongers96/suii_3d_vision_ros/blob/master/images/Distance_tube.png)
 
 The distance tube was not recognized by the segmentation algorithm with the current filter values. The object is too small to be detected and is seen as table. This could be solved when YOLO is fully integrated and other, more aggressive, filter values can be used. By now there is no data that can be compared with the 2D vision test results.
 
 ---
 
 ### Motor
+![Motor accuracy test](https://github.com/JeroenBongers96/suii_3d_vision_ros/blob/master/images/Accuracy_test_motor.png) ![Motor](https://github.com/JeroenBongers96/suii_3d_vision_ros/blob/master/images/Motor.png)
+
 |                                  |2D-vision Error|3D-vision Error|
 |---                               |---            |---            |
 |Standard deviation X [mm]         |1.92           |4.86           |
@@ -84,6 +95,8 @@ The 3D-vision solution scored worse in the X direction and the 2D-vision solutio
 ---
 
 ### R20
+![R20 accuracy test](https://github.com/JeroenBongers96/suii_3d_vision_ros/blob/master/images/Accuracy_test_r20.png) ![R20](https://github.com/JeroenBongers96/suii_3d_vision_ros/blob/master/images/R20.png)
+
 |                                  |2D-vision Error|3D-vision Error|
 |---                               |---            |---            |
 |Standard deviation X [mm]         |0.87           |3.10           |
@@ -96,6 +109,8 @@ The 3D-vision solution shows to get worse results compared to the 2D-vision solu
 ---
 
 ### Small aluminum profile
+![Small aluminum profile accuracy test](https://github.com/JeroenBongers96/suii_3d_vision_ros/blob/master/images/Accuracy_test_small_aluminum_profile.png) ![Small aluminum profile](https://github.com/JeroenBongers96/suii_3d_vision_ros/blob/master/images/Small_uluminum_profile.png)
+
 |                                  |2D-vision Error|3D-vision Error|
 |---                               |---            |---            |
 |Standard deviation X [mm]         |8.45           |0.58           |
@@ -108,6 +123,8 @@ The 3D-vision solution scored better with the small aluminum profile compared to
 ---
 
 ### Small black profile
+![Small black profile accuracy test](https://github.com/JeroenBongers96/suii_3d_vision_ros/blob/master/images/Accuracy_test_small_black_profile.png) ![Small black profile](https://github.com/JeroenBongers96/suii_3d_vision_ros/blob/master/images/Small_black_profile.png)
+
 |                                  |2D-vision Error|3D-vision Error|
 |---                               |---            |---            |
 |Standard deviation X [mm]         |-              |6.47           |
@@ -120,6 +137,8 @@ Since RoboHub Eindhoven didn’t test this object, the result aren’t compared.
 ---
 
 ### Small nut
+![Small nut accuracy test](https://github.com/JeroenBongers96/suii_3d_vision_ros/blob/master/images/Accuracy_test_small_nut.png) ![Small nut](https://github.com/JeroenBongers96/suii_3d_vision_ros/blob/master/images/Small_nut.png)
+
 |                                  |2D-vision Error|3D-vision Error|
 |---                               |---            |---            |
 |Standard deviation X [mm]         |0.98           |0.81           |
