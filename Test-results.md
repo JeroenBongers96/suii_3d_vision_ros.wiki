@@ -76,7 +76,9 @@ The results between 2D and 3D-vision are approximately the same. The 2D-vision s
 ### Distance tube
 ![Distance tube](https://github.com/JeroenBongers96/suii_3d_vision_ros/blob/master/images/Distance_tube.png)
 
-The distance tube was not recognized by the segmentation algorithm with the current filter values. The object is too small to be detected and is seen as table. This could be solved when YOLO is fully integrated and other, more aggressive, filter values can be used. By now there is no data that can be compared with the 2D vision test results.
+The distance tube was not recognized by the segmentation algorithm with the current filter values. The object is too small to be detected and is seen as table (showed in image below). This could be solved when YOLO is fully integrated and other, more aggressive, filter values can be used. By now there is no data that can be compared with the 2D vision test results.
+
+![Distance tube error](https://github.com/JeroenBongers96/suii_3d_vision_ros/blob/master/images/distancetube_z_35.png)
 
 ---
 
