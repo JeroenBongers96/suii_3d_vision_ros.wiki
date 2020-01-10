@@ -1,6 +1,6 @@
 # Test Results
 
-The [suii_3d_vision_ros](https://github.com/JeroenBongers96/suii_3d_vision_ros) code has been tested and is compared with the test results from [2D_Camera_Accuracy_Test](https://github.com/RoboHubEindhoven-User/suii/wiki/Camera_accuracy_test-results).
+The [suii_3d_vision_ros](https://github.com/JeroenBongers96/suii_3d_vision_ros) code has been tested and is compared with the test results from [2D_Camera_Accuracy_Test](https://github.com/RoboHubEindhoven-User/suii/wiki/Camera_accuracy_test-results). Before testing a testplan has been written. This testplan can be found in the Design_Doc file in the [docs](https://github.com/JeroenBongers96/suii_3d_vision_ros/tree/master/docs) folder.
 
 ## Accuracy X,Y,Z and Theta
 ### Axis
