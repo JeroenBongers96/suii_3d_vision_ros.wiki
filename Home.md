@@ -12,5 +12,5 @@ Furthermore, the whole project is documented and can be found in the [docs folde
 
 For more information about the used object detection, please check out [RoboHub Eindhoven wiki](https://github.com/RoboHubEindhoven-User/suii/wiki).
 
-The project is still in development.
+This project is still in development.
 
