@@ -4,6 +4,8 @@ The [suii_3d_vision_ros](https://github.com/JeroenBongers96/suii_3d_vision_ros) 
 
 ## Accuracy X,Y,Z and Theta
 ### Axis
+![Axis accuracy results](https://github.com/JeroenBongers96/suii_3d_vision_ros/blob/master/images/Accuracy_test_axis.png)
+
 |                                  |2D-vision Error|3D-vision Error|
 |---                               |---            |---            |
 |Standard deviation X [mm]         |14.04          |1.21           |
